@@ -3,4 +3,5 @@
 		<script src="{{asset('plugins/bootstrap/js/bootstrap.min.js')}}"></script>
 		<script src="{{asset('plugins/sidemenu/sidemenu.js')}}"></script>
 		<script src="{{asset('js/admin-custom.js')}}"></script>
+		<script src="{{asset('js/form-builder.js')}}"></script>
 		

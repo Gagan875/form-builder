@@ -2,8 +2,6 @@
 /node_modules
 /vendor
 /storage
-composer.json
-composer.lock
 package-lock.json
 package.json
 /public/.htaccess
